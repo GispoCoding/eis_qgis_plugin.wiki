@@ -1,8 +1,6 @@
-# Welcome
+# Welcome to the eis_qgis_plugin wiki!
 
-Welcome to the eis_qgis_plugin wiki!
-
-This wiki acts as a user manual. For using the different tools in the plugin, there are instruction pages which can be accessed through the sidebar.
+This wiki acts as a user manual. For using the different tools in the plugin, there are instruction pages which can be accessed through the sidebar on the right. On this page, there are instructions for installing and starting the plugin.
 
 ## Install
 
