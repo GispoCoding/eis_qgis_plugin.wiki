@@ -34,7 +34,8 @@ type or input data. The *Clear plot* button will remove the produced plot from t
 clicking *Clear plot* will also close the popup window with your plot if you have transferred it to a new window.
 
 
-![EDA_histogram](https://github.com/user-attachments/assets/08fce88d-2520-4dc5-a29b-0f10f6f543bb)
+![EDA_histogram](https://github.com/user-attachments/assets/db51146c-021e-4632-9848-15facdaa7a4a)
+
 
 
 ## Statistics
