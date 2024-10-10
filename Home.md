@@ -13,5 +13,11 @@ Note: As the EIS QGIS Plugin is still WIP, you first need to enable Experimental
 
 ![install_settings](https://github.com/user-attachments/assets/e09cdda1-b8a9-4023-9126-8cce805028d6)
 
+## Using the Plugin
 Now you are ready to use the the plugin! It can then be accessed via the toolbar. If the icon does not appear in the toolbar, make sure the plugin is enabled (checkbox) in the QGIS Plugin Repository.
 ![icon](https://github.com/user-attachments/assets/8d986b67-702b-4ed1-9ad9-90105ac0cca2)
+
+EIS Wizard consists of separate views for each step of prospectivity analysis (*Mineral system proxies*,
+*EDA*, *Modeling*), a page for settings (*Settings*) and an information page about the wizard (*About*). You can change the view using the toolbar on the left.
+
+![about](https://github.com/user-attachments/assets/ab1a2709-b7f4-4900-9b48-4f54d154216a)
