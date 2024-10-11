@@ -53,10 +53,12 @@ When a machine learning model is trained, information about it is saved to the Q
 ## Testing
 In the *Testing* tab, you can evaluate the previously trained model. In the first section (1), there are fields for selecting the trained model and setting save paths for the outputs. If you have previously trained a model, the first two fields (*Model instance name* and *Model file*) are filled automatically. If you have trained multiple models, remember to select the one you wish to test. After (optionally) setting save paths for the output rasters, move on to the *Evidence data* section (2). 
 
-Next, you must select the input data for testing the model. Set the evidence data layers so that the order matches the tags. Once the data is set, a classification threshold (3) and labels (4) are set. Before testing the model, select which metrics you wish to be computed. Perform model testing by pressing *Run*. The results and other information about the execution are printed to the field below. With *Reset* button, you can change parameters (3) and metrics (5) back to defaults. You can stop the testing using the *Cancel* button.
+Next, you must select the input data for testing the model. Set the evidence data layers so that the order matches the tags. Once the data is set, a classification threshold (3) and labels (4) are set. Before testing the model, select which metrics you wish to be computed. Perform model testing by pressing *Run*. The results and other information about the execution are printed in the field below. With *Reset* button, you can change parameters (3) and metrics (5) back to defaults. You can stop the testing using the *Cancel* button.
 
 ![Modeling_testing](https://github.com/user-attachments/assets/8f5cb1cd-c893-4fbd-9eda-3da65a760497)
 
 
 ## Application
-WIP
+In *Application* tab, you can apply your trained and tested model on new, unseen data. The structure of the *Application* tab is very similar to the *Testing* tab: First, select your trained model and (optionally) set the output save paths (1). Then, select the data (2) which you wish to make predictions about. Set classification threshold (3) or use the default value and press *Run* to apply the trained model to the data. Again, the results and information about the execution are printed in the field below.
+
+![Modeling_application](https://github.com/user-attachments/assets/c131ca16-2294-44a7-9aac-c5502c0755cf)
