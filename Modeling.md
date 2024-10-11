@@ -22,7 +22,7 @@ Each tool will open a separate window. On the top of such window, there are two 
 
 ## Training 
 
-In the *Training* tab, you can train the previously selected machine learning model. The following instructions apply to all models except [*Fuzzy Overlay*](#fuzzy-overlay). First, on top of the tab (1), the model is given a name and a save path. Then, in the *Evidence data* section (2), layers used as input data are set. You can use more than one layer: simply add or delete layers by pressing the ![plus_button](https://github.com/user-attachments/assets/0f4ed408-718e-45f2-ad96-250821a1aecf) and ![minus_button](https://github.com/user-attachments/assets/b8747ccd-ef3b-4f6c-881d-69d125c95ebf) buttons. When you have selected all the evidence data, press the *Generate tags*. Tags are used for matching the proxies in the correct order when applying the model to a new dataset. This means that the proxies in the new data set can be in a different order, and they are automatically matched using the tags. 
+In the *Training* tab, you can train the previously selected machine learning model. The following instructions apply to all models except [*Fuzzy Overlay*](#fuzzy-overlay). First, on top of the tab (1), the model is given a name and a save path. Then, in the *Evidence data* section (2), layers used as input data are set. You can use more than one layer: simply add or delete layers by pressing the ![plus_button](https://github.com/user-attachments/assets/0f4ed408-718e-45f2-ad96-250821a1aecf) and ![minus_button](https://github.com/user-attachments/assets/b8747ccd-ef3b-4f6c-881d-69d125c95ebf) buttons. When you have selected all the evidence data, either set tags for the layers manually, e.g. "Magnetic", "Electromagnetic", "Distance to structures" etc., or press the *Generate tags*. Tags are used for matching the proxies in the correct order when applying the model to a new dataset. This means that the proxies in the new data set can be in a different order, and they are automatically matched using the tags. 
 
 Before setting the model parameters, you need to choose a layer acting as classification labels or regression targets. The *Labels* input parameter (3) refers to locations of known occurrences of the modeled quantity. The locations are used to generate training data for supervised modeling methods.
 
@@ -51,7 +51,12 @@ When a machine learning model is trained, information about it is saved to the Q
 ![Modeling_fuzzy_overlay](https://github.com/user-attachments/assets/061f2654-c8e1-4fdd-b7c1-d0168073a96c)
 
 ## Testing
-WIP
+In the *Testing* tab, you can evaluate the previously trained model. In the first section (1), there are fields for selecting the trained model and setting save paths for the outputs. If you have previously trained a model, the first two fields (*Model instance name* and *Model file*) are filled automatically. If you have trained multiple models, remember to select the one you wish to test. After (optionally) setting save paths for the output rasters, move on to the *Evidence data* section (2). 
+
+Next, you must select the input data for testing the model. Set the evidence data layers so that the order matches the tags. Once the data is set, a classification threshold (3) and labels (4) are set. Before testing the model, select which metrics you wish to be computed. Perform model testing by pressing *Run*. The results and other information about the execution are printed to the field below. With *Reset* button, you can change parameters (3) and metrics (5) back to defaults. You can stop the testing using the *Cancel* button.
+
+![Modeling_testing](https://github.com/user-attachments/assets/8f5cb1cd-c893-4fbd-9eda-3da65a760497)
+
 
 ## Application
 WIP
