@@ -2,7 +2,7 @@
 
 The *Modeling* view has tools for generating predictive models using multiple explanatory data sets and optionally observations, depending on the modeling method. Currently, five methods are implemented for classification and regression: Logistic regression, Random forests, Gradient boosting, Multilayer perceptrons, and Fuzzy logic. The method can be chosen in the top of the window (1).
 
-Modeling view has four tabs (2): [*Data preparation*](#data-preparation), [*Training*](#training), [*Testing*](#testing) and *Application*.
+Modeling view has four tabs (2): [*Data preparation*](#data-preparation), [*Training*](#training), [*Testing*](#testing) and [*Application*](#application).
 
 ![Modeling](https://github.com/user-attachments/assets/9a61ce41-198c-46a0-a265-17d76adfc3a0)
 
@@ -30,7 +30,7 @@ In the *Model parameters* section (4), you can set various parameters depending 
 
 In the *Validation settings* section (5), you can select a validation method: for each model, there is a basic train-test data split available, but for most, some cross validation (CV) methods can be used as well. You can also disable validation by setting *Validation method* as None (with the exception of the MLPs where test-train split is complementary).
 
-To start a training process, simply press *Start training* below. To stop it, press *Cancel*. To reset *Model parameters* and *Validation settings*, press *Reset*.
+To start a training process, simply press *Start training* below. The *Training log* below the button will fill with information about the training as it goes on and show possible error messages. To stop the training process, press *Cancel*. To reset *Model parameters* and *Validation settings*, press *Reset*.
 
 ![Modeling_training](https://github.com/user-attachments/assets/9cfd5d79-d10c-4bcd-93b3-7ac228100681)
 
@@ -46,8 +46,12 @@ In the *Fuzzy memberships* tab, first you select the input raster and (optionall
 
 In the *Fuzzy overlay* tab, you can compute the fuzzy overlay of two or more rasters. You can add and delete rasters using the ![plus_button](https://github.com/user-attachments/assets/1e4d304e-e08f-4aaf-91fe-e6f58b4a8775) and ![minus_button](https://github.com/user-attachments/assets/01238277-40ff-4e72-9eb1-89848afcc9bb) buttons. First you select the inputs in the *Rasters to overlay* section (1). Note, that the inputs needs to be in range [0, 1]. Then, (optionally) set a save path to the output raster. In the *Fuzzy method* section, you select a suitable Fuzzy overlay method and press *Run*. The output will appear in your QGIS project.
 
+When a machine learning model is trained, information about it is saved to the QGIS project file by a class called ModelManager. Essentially, there is a minimal model database in the project file that makes it possible to test, apply and inspect previously trained models in separate sessions (so after QGIS is closed). 
+
 ![Modeling_fuzzy_overlay](https://github.com/user-attachments/assets/061f2654-c8e1-4fdd-b7c1-d0168073a96c)
 
 ## Testing
+WIP
 
-
+## Application
+WIP
