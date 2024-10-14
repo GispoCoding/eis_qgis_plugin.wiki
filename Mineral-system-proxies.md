@@ -58,6 +58,6 @@ First, in the *Input* section, select the input vector layer (1) and attribute (
 
 Anomaly can be defined as values higher or lower than a threshold, when one threshold value is given. It is also possible to provide two threshold values, when anomaly is defined either as in-between or outside these values. 
 
-First, select the input raster (1), which, in case you didn't skip the previous step, is the interpolation raster. Then, in the *Method settings* section, you select the threshold criterion (2) and its value(s) (3). Additionally, you can select a maximum distance (4), similarly to *Distance to features*. Finally, you can set a save path (5) for the output raster and hit *Run* to begin the computation. Once it is complete, the output appears in your QGIS project and you can return to the Proxies view by pressing *Finish*.
+First, select the input raster (1), which, in case you didn't skip the previous step, is the interpolation raster. Then, in the *Method settings* section, you select the threshold criterion (2) and its value(s) (3). Additionally, you can select a maximum distance (4), similarly to [*Distance to features*](#distance-to-features). Finally, you can set a save path (5) for the output raster and hit *Run* to begin the computation. Once it is complete, the output appears in your QGIS project and you can return to the Proxies view by pressing *Finish*.
 
 ![Proxy_distance_to_anomaly](https://github.com/user-attachments/assets/c10ab9e4-a1a4-4a17-bd9a-53c7ce82b1d3)
