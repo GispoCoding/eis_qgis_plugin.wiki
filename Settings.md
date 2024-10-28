@@ -5,10 +5,12 @@ The first thing to do after installing the plugin is to visit the *Settings* pag
 The *Settings* page contains some additional settings:
 * Default base raster setting (3) that can be used prefill base raster selections EIS Wizard
 * Docked EIS Wizard (4) that you can set to make EIS Wizard dock to the QGIS main window instead of opening as a new window
-* Various default visualization options (5) that will be used for plots and layers
-* Categorize outputs into layer groups (6) automatically. This is used when producing Mineral proxy layers. 
+* Minimize page entries in EIS Wizard (5) which makes only icons shows for each page
+* Various default visualization options (6) that will be used for plots and layers
+* Categorize outputs into layer groups (7) automatically. This is used when producing Mineral proxy layers. 
 
 Remember to press *Save* button to save the changes. Using *Reset* you change the settings back to defaults.
 
-![Settings](https://github.com/user-attachments/assets/230f2627-0013-439b-a5a1-b3167e5cae86)
+![Settings](https://github.com/user-attachments/assets/52f21c53-adc9-4b15-b6e5-9ff5ce09dcd6)
+
 
