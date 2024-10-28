@@ -26,7 +26,13 @@ Below the *Mineral system* and *Study scale* drop-down menus there is a list of 
 - *Depositional processes*
 - *Mineralisation, remobilization, modification*.
 
-![mineral_system_proxies](https://github.com/user-attachments/assets/eb7f3733-d900-4c20-8447-348bda6c7d8c)
+### Configuring mineral systems and proxies
+EIS QGIS Plugins gives the option to use custom mineral systems and proxies to be as extendable and flexible as possible. To create, delete, import or export a new mineral system, press the **Configure mineral system** button (5). When you add a new mineral system, you can either initialize it as empty or copy all proxies from another system. When you export your mineral system, it is saved a .json file that can be imported by other users.
+
+To configure proxies of the selected custom mineral system (the default mineral systems of the plugin cannot be modified – if you wish to extend them, create a copy and modify the copy), click the **Configure proxies** button (6). The buttons shows a menu that allows you to define a proxy, add/import proxy from another system, edit an existing proxy and delete a proxy. Selecting any of these items opens a new dialog with options and inputs relevant to the action.
+
+![proxy_view](https://github.com/user-attachments/assets/2996d18c-4d5b-4530-8059-245fd26a0060)
+
 
 ## Proxy processing view
 
