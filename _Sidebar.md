@@ -4,3 +4,4 @@
 - [Modeling](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Modeling)
 - [History](https://github.com/GispoCoding/eis_qgis_plugin/wiki/History)
 - [Settings](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Settings)
+- [Processing](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Processing)
