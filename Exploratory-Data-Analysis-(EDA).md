@@ -1,8 +1,7 @@
 ## Overview
 The Exploratory Data Analysis (EDA) page facilitates data exploration with plots, statistics and exploratory tools in their own tabs.
 
-![EDA_tabs](https://github.com/user-attachments/assets/e8453f33-5af5-4363-8d8a-ada565abf879)
-
+![image](https://github.com/user-attachments/assets/d47f562c-a7dd-4e87-86df-879433c00b71)
 
 ## Plots
 Using EIS Wizard plots, you can visualize distributions and relationships between variables to identify (anomaly) thresholds, correlations and other patterns of interest. Currently the following plot types are available:
