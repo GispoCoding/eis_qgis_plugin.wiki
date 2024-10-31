@@ -15,7 +15,7 @@ For installation instructions, [check the README of this repository](https://git
 EIS QGIS Plugin has essentially two parts: EIS Processing and EIS Wizard. EIS Processing is a collection of processing algorithms that implement the individual tools of EIS Toolkit. EIS Wizard is a QGIS plugin application that seeks to facilitate MPM work in a guided and convenient way for users. 
 
 ### EIS Processing
-EIS Processing algorithms are listed in the Processing Toolbox of QGIS under EIS provider. Tools are categorized similarly as in EIS Toolkit. For a full list of algorithms available, refer to the Processing page of this wiki (TBD).
+EIS Processing algorithms are listed in the Processing Toolbox of QGIS under EIS provider. Tools are categorized similarly as in EIS Toolkit. For a full list of algorithms available, refer to the Processing page of this wiki.
 
 ### EIS Wizard
 EIS Wizard has pages for different parts of a MPM workflow plus **Settings** and **About** pages. EIS Wizard can be opened by clicking the EIS Plugin icon in the Plugins Toolbar. 
