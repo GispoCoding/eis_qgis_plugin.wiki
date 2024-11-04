@@ -1,5 +1,5 @@
 ## Processing Toolbox
-EIS Processing algorithms are listed in the Processing Toolbox. It is hidden by default. To display the toolbox, from the top bar, either select `View` -> `Panels` -> `Processing Toolbox` or `Processing` -> `Toolbox`. By default, the toolbox will appear on the right side of the QGIS main window. In addition to the EIS processing algorithms, the toolbox will display all the native QGIS processing algorithms. You can use the search field to filter the results.
+EIS Processing algorithms are listed in the Processing Toolbox. It is hidden by default. To display the Processing Toolbox panel, select `Processing` -> `Toolbox` in the top menu bar of QGIS. In addition to the EIS processing algorithms, the toolbox will display all the native QGIS processing algorithms. You can use the search field to filter the results.
 
 ![processing_toolbox](https://github.com/user-attachments/assets/20d13d28-dee3-4524-b6b3-7cf82db0bc81)
 
