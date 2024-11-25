@@ -2,6 +2,7 @@
 - [Mineral system proxies](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Mineral-system-proxies)
 - [EDA](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Exploratory-Data-Analysis-(EDA))
 - [Modeling](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Modeling)
+- [Evaluation](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Evaluation)
 - [History](https://github.com/GispoCoding/eis_qgis_plugin/wiki/History)
 - [Settings](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Settings)
 - [Processing](https://github.com/GispoCoding/eis_qgis_plugin/wiki/Processing)
