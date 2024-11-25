@@ -31,8 +31,7 @@ EIS QGIS Plugins gives the option to use custom mineral systems and proxies to b
 
 To configure proxies of the selected custom mineral system (the default mineral systems of the plugin cannot be modified – if you wish to extend them, create a copy and modify the copy), click the **Configure proxies** button (6). The buttons shows a menu that allows you to define a proxy, add/import proxy from another system, edit an existing proxy and delete a proxy. Selecting any of these items opens a new dialog with options and inputs relevant to the action.
 
-![proxy_view](https://github.com/user-attachments/assets/2996d18c-4d5b-4530-8059-245fd26a0060)
-
+![proxy_view](https://github.com/user-attachments/assets/21dcbde4-3bb2-4083-b7fa-e0b480898964)
 
 ## Proxy processing view
 
@@ -46,7 +45,7 @@ Distance to features (also known as _Distance computation_ in EIS Processing) to
 
 First in the *Input* section, select the input vector layer (1) and optionally set the maximum distance (2) up to which the distances are computed. In the *Output* section, you can set a save path (3) for the output raster. If left empty, the output raster is a temporary layer which can be saved later (**Note that if you exit QGIS without saving the temporary layer, you will lose it!**). Before computing the distances you need to decide whether the pixel size and extent of the output raster (4) are set manually or computed from a base raster. Once the parameters are set, press *Run* to begin processing. If you want to cancel the computation, press *Cancel*. Once the computation has finished, the produced output raster is loaded as a layer in you QGIS project. You can return to the Proxies view by clicking the *Back* button.
 
-![Proxy_distance_to_features](https://github.com/user-attachments/assets/4704badd-17db-4d4c-a5d8-f7cef1145a12)
+![proxy_distance_to_features](https://github.com/user-attachments/assets/2ef65098-dc74-4d54-bbdc-5b037368aba0)
 
 ### Distance to anomaly
 
@@ -54,10 +53,12 @@ Distance to anomaly is a workflow step that needs an input raster. If you have a
 
 In the *Input* section, select the input vector layer (1) and attribute (2) on which you want to perform interpolation. Then, in the *Method settings* section, select either of the two interpolation methods (3), inverse distance weighting (IDW) and kriging, and set the parameters (4) or use the default ones. 
 
-![Proxy_interpolation](https://github.com/user-attachments/assets/87532bef-769d-4852-b56f-6755353b39e3)
+![proxy_interpolation](https://github.com/user-attachments/assets/47b2e5db-f1ad-432d-bc59-68bc867597c9)
+
 
 Anomaly can be defined as values higher or lower than a threshold, when one threshold value is given. It is also possible to provide two threshold values, when anomaly is defined either as in-between or outside these values. 
 
 If you started the workflow by interpolating, the input raster (1) will be your interpolation result raster automatically. In the *Method settings* section, you select the threshold criterion (2) and its value(s) (3). Additionally, you can select a maximum distance (4), similarly to [*Distance to features*](#distance-to-features).
 
-![Proxy_distance_to_anomaly](https://github.com/user-attachments/assets/c10ab9e4-a1a4-4a17-bd9a-53c7ce82b1d3)
+![proxy_distance_to_anomaly](https://github.com/user-attachments/assets/c003d8ce-4a92-4bf1-900b-28738da1d715)
+
